@@ -119,6 +119,13 @@
    "list": "amiga-v4-202612231624.json",
    "version": "1.0.1 (68ceb717) V4",
    "upstream": "68ceb717"
+  },
+  {
+   "serial": 202612231641,
+   "compat": 31,
+   "list": "amiga-v4-202612231641.json",
+   "version": "1.0.1 (68ceb717) V4",
+   "upstream": "68ceb717"
   }
  ],
  "compat": [
