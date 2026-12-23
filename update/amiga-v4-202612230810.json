@@ -1,0 +1,1626 @@
+{
+ "format": 1,
+ "platform": "amiga-v4",
+ "version": "1.0.1 (68ceb717) V4",
+ "serial": 202612230810,
+ "notes": "SWOS UNITED 1.0.1, NETPLAY 31|FOR THE VAMPIRE V4",
+ "base": "https://raw.githubusercontent.com/tommysammy1976/SWOSUnited_V4/main/update/",
+ "files": [
+  {
+   "path": "SWOSU_V4",
+   "size": 5395720,
+   "sha256": "21d4d6c45bfa445521d5a23734c28772a078eec890b92643686c231df009c3a2",
+   "gz": 2535112,
+   "first": true,
+   "exec": true
+  },
+  {
+   "path": "data/CREDITS.txt",
+   "size": 4448,
+   "sha256": "efff7597a2aa094b381f9de550f030a9c945252ccec33bc53edf3f8079e882c1",
+   "gz": 1827
+  },
+  {
+   "path": "data/credits_icons.bmp",
+   "size": 12278,
+   "sha256": "883b142fa73ece0a0b4794faea6a362ee8002a900b37f139e23167ed3e8bf025",
+   "gz": 5774
+  },
+  {
+   "path": "data/credits_icons.png",
+   "size": 19242,
+   "sha256": "9019fdff94c1943c9168032dd90cc84f8276bdcc0ebf01d1887d534288338a86",
+   "gz": 19270
+  },
+  {
+   "path": "data/v4intro.dat",
+   "size": 923144,
+   "sha256": "712038a347fa8cf45062e5502df3e1c8b0032237164f0c0e74e0863d8c480feb",
+   "gz": 164781
+  },
+  {
+   "path": "data_json/career_params.json",
+   "size": 3627,
+   "sha256": "e560e65ac06fc94c97d6f619931313224710aebaf372c4b896d6bf087fd8b215",
+   "gz": 1474
+  },
+  {
+   "path": "data_json/competitions/career.json",
+   "size": 3884,
+   "sha256": "3ac300c00cf220d057408ba28ac35894c480008630acdafc744c671fd9c6aa74",
+   "gz": 443
+  },
+  {
+   "path": "data_json/competitions/countries.json",
+   "size": 9394,
+   "sha256": "e2eb0074f2ec46c9043c349a102879c24991dd2e3429661408d900a907d5df07",
+   "gz": 1279
+  },
+  {
+   "path": "data_json/competitions/country_competitions.json",
+   "size": 13143,
+   "sha256": "a7f5365b6dd4865653ad46563d1ce99386c3811de13e479c67c28ca8b81f568b",
+   "gz": 1842
+  },
+  {
+   "path": "data_json/competitions/cups.json",
+   "size": 86183,
+   "sha256": "8080eb3021bd6168d83daf914b3d0d8d908201d1bb79fc437e649a9eb79f793e",
+   "gz": 3583
+  },
+  {
+   "path": "data_json/competitions/league_blocks.json",
+   "size": 6112,
+   "sha256": "cdd4e67049af08692087983689ee60e4593b61f3cba806ab859686c4c438a520",
+   "gz": 404
+  },
+  {
+   "path": "data_json/competitions/leagues.json",
+   "size": 52745,
+   "sha256": "49fd1025aa30bc26f9edc5c0380e8df9b994dc197a2c6911f8463bad6d293935",
+   "gz": 2187
+  },
+  {
+   "path": "data_json/competitions/playoffs.json",
+   "size": 5362,
+   "sha256": "8ce49e1b71c84cc457ed348abe844df15f1e1662cb7d687408a99b060353a37d",
+   "gz": 492
+  },
+  {
+   "path": "data_json/competitions/qualifying.json",
+   "size": 3195,
+   "sha256": "9e811d6adf44c1789a12e5e37ba52671332b3822fff464cdb2d34118662bcb22",
+   "gz": 556
+  },
+  {
+   "path": "data_json/competitions/seed_buckets.json",
+   "size": 4899,
+   "sha256": "dc5fba4e182e3b77d20ebc00fd8e48e969c3f1a68ccdc6dce6bbd123d847a971",
+   "gz": 759
+  },
+  {
+   "path": "data_json/competitions/tournaments.json",
+   "size": 36055,
+   "sha256": "a66150e6628ea1f703abce377472b1a072ba64c5741e306cb0fb044f73963f79",
+   "gz": 2270
+  },
+  {
+   "path": "data_json/menus/_symbols.json",
+   "size": 19010,
+   "sha256": "cde41d83a076881892733d7e24a6e943555c74aed74e00a4251b813eb9e1bfd8",
+   "gz": 3938
+  },
+  {
+   "path": "data_json/menus/buyOtherPlayersMenu.json",
+   "size": 10474,
+   "sha256": "6357b3f8f66344d294f5fc8a68aeabfc039eb4cf16ffa4e1cc58d776929213f8",
+   "gz": 895
+  },
+  {
+   "path": "data_json/menus/buyPlayerMenu.json",
+   "size": 5587,
+   "sha256": "4091fb2598d0cf4a7faf1fc2efc9b915e107924493be33bf4adee3165990c662",
+   "gz": 609
+  },
+  {
+   "path": "data_json/menus/careerMenu.json",
+   "size": 9034,
+   "sha256": "6b586302dd956c6748d3c462378ae5e2dde32667db5226b0af35b13789551a4c",
+   "gz": 850
+  },
+  {
+   "path": "data_json/menus/careerOverMenu.json",
+   "size": 4504,
+   "sha256": "3d841d5d71df8f950b0ae2e270492e877497173ec345c8e6b4d76733450f49c3",
+   "gz": 569
+  },
+  {
+   "path": "data_json/menus/chairmanMemosMenu.json",
+   "size": 2470,
+   "sha256": "f82cd33125ed272fc18dca535adaf08b4c8273850c0f97ce8067ec6d47a35287",
+   "gz": 445
+  },
+  {
+   "path": "data_json/menus/chooseTacticsMenu.json",
+   "size": 4631,
+   "sha256": "fad443f9a8775bf5fc4d7567df60731731fe322ff054113bacf7d18517e11393",
+   "gz": 484
+  },
+  {
+   "path": "data_json/menus/chooseTeamsFriendlyMenu.json",
+   "size": 23263,
+   "sha256": "847af50cdc1095f33b17c27b27c0d3782db1b030116c679ffeb0ef4bb2b87cbb",
+   "gz": 1511
+  },
+  {
+   "path": "data_json/menus/chooseTeamsFriendlyMenu2.json",
+   "size": 28671,
+   "sha256": "d12fa9e26a01a9c5bff7933b0dd378a6f3e35428ffe76f83949b2bd8c222d687",
+   "gz": 1705
+  },
+  {
+   "path": "data_json/menus/chooseTeamsMenu.json",
+   "size": 4148,
+   "sha256": "f4f89076433c00b95be967e802c180bf55439cf8f3694ede104f0fa95aeb1b28",
+   "gz": 526
+  },
+  {
+   "path": "data_json/menus/clubBusinessMenu.json",
+   "size": 8327,
+   "sha256": "b241f38398e7d336c8ac459baf7fbbaad2c8a4a025235aecfd5bb9773100b625",
+   "gz": 771
+  },
+  {
+   "path": "data_json/menus/competitionStatsMenu.json",
+   "size": 4725,
+   "sha256": "e19a4ad04ec907cf8e92e7239da42f21bef2c24bc258083d36b5f2d8d6bd8a85",
+   "gz": 528
+  },
+  {
+   "path": "data_json/menus/competitionTopGoalScorersMenu.json",
+   "size": 16122,
+   "sha256": "dc8e27c3caef4431d2b66bb0336c2b0c7749fccba26ca4afe848bf8f11327995",
+   "gz": 706
+  },
+  {
+   "path": "data_json/menus/contestMenu.json",
+   "size": 16659,
+   "sha256": "052fee5b7e057364d13d0e0c8a14a0b3be26f22a0f259ca1dec3c4b8dfaf9fc1",
+   "gz": 1174
+  },
+  {
+   "path": "data_json/menus/continueAbortMenu.json",
+   "size": 2085,
+   "sha256": "98cc46a8200dbc224aca78f2a7eba776d3aef14f27cb11121888b9f2f41a47f1",
+   "gz": 403
+  },
+  {
+   "path": "data_json/menus/continueMenu.json",
+   "size": 1027,
+   "sha256": "87f1fac4ac1ce18c6af17235e5fad418dbcaf031b822c281fb030f41866bd891",
+   "gz": 323
+  },
+  {
+   "path": "data_json/menus/designDiyCupMenu.json",
+   "size": 26779,
+   "sha256": "8e9972a6693e023eed2ccab2be20b726ae496a257196385b7479822012894cac",
+   "gz": 1456
+  },
+  {
+   "path": "data_json/menus/designDiyLeagueMenu.json",
+   "size": 12511,
+   "sha256": "49ff5fd7f209e86f1806b3427b95bfe3cb01fd40441a33933d64040bdf6cefd4",
+   "gz": 1003
+  },
+  {
+   "path": "data_json/menus/designDiyTournamentMenu.json",
+   "size": 49330,
+   "sha256": "e89885cb628daae587bf0a0dbafb1916df4eb76a090db13b661a0656bd6b53e6",
+   "gz": 2260
+  },
+  {
+   "path": "data_json/menus/diyCupMenu.json",
+   "size": 21709,
+   "sha256": "faf28c96d367dba1a003751639895ebfed29c1817e359afd29a8bc2227e1911c",
+   "gz": 997
+  },
+  {
+   "path": "data_json/menus/diyLeagueTournamentMenu.json",
+   "size": 19795,
+   "sha256": "5c1d4e13c305de7d693002de5c6d41c2aa3677f8800e5045a419f6c2c2175fb5",
+   "gz": 1073
+  },
+  {
+   "path": "data_json/menus/editTacticsMenu.json",
+   "size": 16966,
+   "sha256": "8511d21ff8cbcc40369f75d3d4ba75947c8b2d2b51cb541a69b858d7b8bfad40",
+   "gz": 1336
+  },
+  {
+   "path": "data_json/menus/editTeamsMenu.json",
+   "size": 33620,
+   "sha256": "3fcc93c390acd4433404f99603342be099466d9ac5654983802c5116800b8460",
+   "gz": 1732
+  },
+  {
+   "path": "data_json/menus/friendlyGameMenu.json",
+   "size": 5892,
+   "sha256": "abd6f913d59955b06dc8aede4ca6052cf12a44407532c92d432ce7eeaa34bcbf",
+   "gz": 670
+  },
+  {
+   "path": "data_json/menus/gotJobOfferMenu.json",
+   "size": 5876,
+   "sha256": "98165673c33616714b7058b532105e6649db2cb7e581022278681848f673b0a7",
+   "gz": 604
+  },
+  {
+   "path": "data_json/menus/highlightsMenu.json",
+   "size": 2960,
+   "sha256": "810e4faa38c74d34e8168ddac5f6b8ba117ccafdacd826aaf4379dc8678c630c",
+   "gz": 450
+  },
+  {
+   "path": "data_json/menus/importTacticsMenu.json",
+   "size": 9272,
+   "sha256": "595e6e37b6442f0db39ed65497ebe0a56353f897a969d7e955dfe09735683bb1",
+   "gz": 838
+  },
+  {
+   "path": "data_json/menus/jobOffersMenu.json",
+   "size": 8839,
+   "sha256": "a13cdd4fe9255635496c4f87e9bba35e9c192ea6b8a7635522c29c6012b31e98",
+   "gz": 795
+  },
+  {
+   "path": "data_json/menus/managementRecordMenu.json",
+   "size": 9774,
+   "sha256": "b9b4fd17923445b379d71932ddb3089eddb55827b0a854e6e176030419d51fab",
+   "gz": 761
+  },
+  {
+   "path": "data_json/menus/nationalTeamAddPlayerMenu.json",
+   "size": 3000,
+   "sha256": "de8571af94c8179b287cf8a056c41548ac63a4deef0eaab3fd181955f37a1304",
+   "gz": 456
+  },
+  {
+   "path": "data_json/menus/offersMenu.json",
+   "size": 4368,
+   "sha256": "817e48878f2ffda2f1906ba9408fd1b99fa5beb3f89b3496589931b8530a3876",
+   "gz": 597
+  },
+  {
+   "path": "data_json/menus/optionsMenu.json",
+   "size": 12778,
+   "sha256": "06e99e3c9a4f7ee8c11f811e701e5868d285e8d969233be573bbd0442a96b1bd",
+   "gz": 1033
+  },
+  {
+   "path": "data_json/menus/playMatchMenu.json",
+   "size": 25808,
+   "sha256": "bec278b8480ef3c7504c72a3a5b63106ebca616b77f921238d777ee9adc20495",
+   "gz": 1730
+  },
+  {
+   "path": "data_json/menus/playerOffersMenu.json",
+   "size": 10122,
+   "sha256": "c14a476ede225e3841aaeb0bb1269a870efd2ed44aaef27cfcb740f8907afe73",
+   "gz": 886
+  },
+  {
+   "path": "data_json/menus/playerTransferMenu.json",
+   "size": 8843,
+   "sha256": "90087724c7e3216ca38fb896bc9515d988809c8c40fd26e04202b9230a616f17",
+   "gz": 797
+  },
+  {
+   "path": "data_json/menus/selectFilesMenu.json",
+   "size": 21130,
+   "sha256": "2d7812da58ea85384046144c3ea49bb1c98c54dddb82d8ede10a6a7ba8fe4d92",
+   "gz": 1400
+  },
+  {
+   "path": "data_json/menus/selectNationalTeamMenu.json",
+   "size": 13671,
+   "sha256": "3f0fa2e23da91a90863a25b86f87ceb048e10005cd324ad786889be117eb1f53",
+   "gz": 1106
+  },
+  {
+   "path": "data_json/menus/selectTeamsForTacticsMenu.json",
+   "size": 24837,
+   "sha256": "411f2dd05a3994ed640340bd7a23082124d01e93c27c86b4f0afba0991f93842",
+   "gz": 1453
+  },
+  {
+   "path": "data_json/menus/selectTeamsMenu.json",
+   "size": 33225,
+   "sha256": "c61b2b07c526f06174d4aa6e940c15631e4055e5a7f5f7088e4329b8b09b1054",
+   "gz": 1912
+  },
+  {
+   "path": "data_json/menus/showPlayerMarketMenu.json",
+   "size": 11543,
+   "sha256": "d19b802ed626c71bb4667b9891e813373cf0410849dcb6d57cde5781db25ac22",
+   "gz": 1020
+  },
+  {
+   "path": "data_json/menus/squadMenu.json",
+   "size": 20920,
+   "sha256": "9b0df11f7ffde15465e2214b3340ce1e7c52f54548f685c6cd86185fd88c5458",
+   "gz": 1459
+  },
+  {
+   "path": "data_json/menus/stadiumMenu.json",
+   "size": 17201,
+   "sha256": "322ee2a17e09e13822f16e4eb912c17297db9fbb4d6421fd547763269bfc34c1",
+   "gz": 826
+  },
+  {
+   "path": "data_json/menus/swosMainMenu.json",
+   "size": 10689,
+   "sha256": "bebb1b10219664e03d69db2e32aeff40849151dd32c95226081f9ab528245733",
+   "gz": 959
+  },
+  {
+   "path": "data_json/menus/thirdPartyOfferMenu.json",
+   "size": 10495,
+   "sha256": "6f58c6d13f35d28e0f6e40101526677509ade6f488d5156221b64d6299ac11dd",
+   "gz": 908
+  },
+  {
+   "path": "data_json/menus/topGoalScorersMenu.json",
+   "size": 9213,
+   "sha256": "4a2697c08cd937c51914de0c47fdcebc8d704f3bf23e1ed660b6a80fbd9e840a",
+   "gz": 720
+  },
+  {
+   "path": "data_json/menus/transferMarketMenu.json",
+   "size": 12734,
+   "sha256": "b50d0e97f35bfe6061b96d1c743d8d0cb2c9581af4ce6d48d8896da2d32cfcf0",
+   "gz": 1017
+  },
+  {
+   "path": "data_json/menus/viewCompetitionsMenu.json",
+   "size": 6440,
+   "sha256": "96871e29f6585ccc200da13d12afb3cc2376b47da5886e01f7fd91eb2686bad5",
+   "gz": 600
+  },
+  {
+   "path": "data_json/menus/viewSquadMenu.json",
+   "size": 12585,
+   "sha256": "1d61f147f276deea83c11a530dd7bf7d594c2666cfcfe7f32288a1f08ecc2b7b",
+   "gz": 1013
+  },
+  {
+   "path": "data_json/menus/openswos/choiceMenu.json",
+   "size": 7655,
+   "sha256": "9f24f1764a17d56bc94f468fbc4bee83d2c2df8b139a45a1d53f9659a736343f",
+   "gz": 769
+  },
+  {
+   "path": "data_json/menus/openswos/contiConfsMenu.json",
+   "size": 5371,
+   "sha256": "21a296dffdaebd1cd0593393c2f16e8b1228259caa9d958a3453f5fd15447b97",
+   "gz": 730
+  },
+  {
+   "path": "data_json/menus/openswos/contiRoundMenu.json",
+   "size": 43023,
+   "sha256": "5510bbc8083a9d007633019397aa822d2b20a4b0c7cfede273b5dc2a57bcc700",
+   "gz": 1989
+  },
+  {
+   "path": "data_json/menus/openswos/contiRoundsMenu.json",
+   "size": 11895,
+   "sha256": "e9bf9afaa2794a0970d10988504f039ea2a8a689c8c1e5a0d78b880b024ba158",
+   "gz": 829
+  },
+  {
+   "path": "data_json/menus/openswos/controlsMenu.json",
+   "size": 11615,
+   "sha256": "489a2f1d3dcc93d47d9802a57d588a83b1f20d4f9a1a7c98b8477819fb0d7836",
+   "gz": 1073
+  },
+  {
+   "path": "data_json/menus/openswos/creditsMenu.json",
+   "size": 2159,
+   "sha256": "002a599959fbb642ed797f8c1722aa21d76e741a5a9906e86a578eb3d8eb6597",
+   "gz": 601
+  },
+  {
+   "path": "data_json/menus/openswos/fullCreditsMenu.json",
+   "size": 1087,
+   "sha256": "5fcc6b0137dd2ecf56eb1e07946bfdca59ad0edaa20e743a32664305ec1e058a",
+   "gz": 506
+  },
+  {
+   "path": "data_json/menus/openswos/joypadConfigMenu.json",
+   "size": 18969,
+   "sha256": "2915c94fb71f78d6fb288ae86bd6aae79f8c1a56d448cf13ec6e2f123a249197",
+   "gz": 1674
+  },
+  {
+   "path": "data_json/menus/openswos/kitsAlikeMenu.json",
+   "size": 6410,
+   "sha256": "b58bf652b8d67dcec54099d837cef98bdddd5dedfe585ee1e50125ea2070d041",
+   "gz": 850
+  },
+  {
+   "path": "data_json/menus/openswos/menuDialog.json",
+   "size": 3421,
+   "sha256": "82aa0375f003daccd196d0ac3326ecd2863e3ec98818a97fe6c699674632efcf",
+   "gz": 641
+  },
+  {
+   "path": "data_json/menus/openswos/modEntriesMenu.json",
+   "size": 5375,
+   "sha256": "32b18d8634c9862b980834114699f21ee8729dafa0f31a3f985d4582e50eb0b4",
+   "gz": 702
+  },
+  {
+   "path": "data_json/menus/openswos/modPageMenu.json",
+   "size": 11249,
+   "sha256": "acb3677033c6baba3a326cea800f3d890bf6f151c55e4fa35e3a63b60a385df9",
+   "gz": 935
+  },
+  {
+   "path": "data_json/menus/openswos/modsMenu.json",
+   "size": 10013,
+   "sha256": "31277a033f1d95e8c74b9de4cd5598b212460c04348778ee1def129f31876878",
+   "gz": 915
+  },
+  {
+   "path": "data_json/menus/openswos/natRankingMenu.json",
+   "size": 3267,
+   "sha256": "1cd6f16a074312c6ddbb9871019df898508344279a3bc864194208766d1a42c9",
+   "gz": 839
+  },
+  {
+   "path": "data_json/menus/openswos/presetWorldsMenu.json",
+   "size": 3722,
+   "sha256": "3ac63fb2319247209008f632327bbe9100d5d0af77115524fa92efd24509d5a6",
+   "gz": 726
+  },
+  {
+   "path": "data_json/menus/openswos/presetYearsMenu.json",
+   "size": 23368,
+   "sha256": "8490ed8133ff097f8b4c952cc469cde99217d450430f587554591d4efadf17cd",
+   "gz": 1090
+  },
+  {
+   "path": "data_json/menus/openswos/quickAccessMenu.json",
+   "size": 3326,
+   "sha256": "5a048de9ec700823d8dd18f0a7a4d6e7b03e5d8339c5247d69058b14d1f25261",
+   "gz": 695
+  },
+  {
+   "path": "data_json/menus/openswos/settingsMenu.json",
+   "size": 7541,
+   "sha256": "4649b6c927ce9ccb073fc96f95c1c9d7ed0695da74f9c13c75db23707daa4f6c",
+   "gz": 1125
+  },
+  {
+   "path": "data_json/menus/openswos/settingsPage.json",
+   "size": 29263,
+   "sha256": "5b98d9a2a5b5342c4004a3e2ba036bcc2330c89251e325b28c8eb5f0e7a985cc",
+   "gz": 1452
+  },
+  {
+   "path": "data_json/menus/openswos/teamPacksMenu.json",
+   "size": 5365,
+   "sha256": "661328da4906052fedcaa1985ba5d713e5583bb1e423ffe940e307ddc6b5ebc2",
+   "gz": 696
+  },
+  {
+   "path": "data_json/menus/openswos/topScorersMenu.json",
+   "size": 2102,
+   "sha256": "2083e8530863b1ea1c9f7089e41a69d33e4887dd0d6e866dbf84035ce1a26d50",
+   "gz": 643
+  },
+  {
+   "path": "data_json/menus/openswos/trophyRoomMenu.json",
+   "size": 3289,
+   "sha256": "fda746c54bbff59357851e7bf1098741093811de99a71d397cff59b0eb3508a0",
+   "gz": 747
+  },
+  {
+   "path": "data_json/menus/openswos/worldCountriesMenu.json",
+   "size": 25170,
+   "sha256": "ba1b2ab294a795f840bb5322028d22051018076d94b152b4c5adf7458213736c",
+   "gz": 1254
+  },
+  {
+   "path": "data_json/menus/openswos/worldMenu.json",
+   "size": 12998,
+   "sha256": "003935e258bb4ae623fd42aac9d02667e224df807bf5597f8446db06296770e5",
+   "gz": 928
+  },
+  {
+   "path": "data_json/menus/p2p/p2pMenu.json",
+   "size": 5049,
+   "sha256": "13d9daa0c6bc63fe96ce1d4ba98ad570eddec7f6f35d6adcb4363efb4beae596",
+   "gz": 831
+  },
+  {
+   "path": "data_json/menus/p2p/rateMatchMenu.json",
+   "size": 6294,
+   "sha256": "6673517a2c457c8d5aecdfa02028debf19b318be72a290433b837321efe45c71",
+   "gz": 850
+  },
+  {
+   "path": "data_json/menus/swos2020/AboutMPMenu.json",
+   "size": 3967,
+   "sha256": "b83d210979c4109a5afa7a0c08706363e4f6f6ff2a2b2beba48be4788d17e228",
+   "gz": 757
+  },
+  {
+   "path": "data_json/menus/swos2020/chartHighlightsMenu.json",
+   "size": 22815,
+   "sha256": "66afc80286b6b2e6cc916afba5b64131e6e0f7c2aed1d38ab9fca35b54cab77e",
+   "gz": 1477
+  },
+  {
+   "path": "data_json/menus/swos2020/cupMatchViewMenu.json",
+   "size": 15711,
+   "sha256": "759ac201f3fbd6d55a6b6cb8f1ca8245b9911b081feaff6954dfc3f331823bac",
+   "gz": 1066
+  },
+  {
+   "path": "data_json/menus/swos2020/customChallengesEditMenu.json",
+   "size": 28982,
+   "sha256": "52badf734741c34b9548a3ab962dfc76a50f7817417c6876fe67a0e00890bd90",
+   "gz": 2036
+  },
+  {
+   "path": "data_json/menus/swos2020/customChallengesMainMenu.json",
+   "size": 3843,
+   "sha256": "948086c56c4f508f8337f94fcd7de0a1e423d3823e696b9ed3eb11fef2ab795b",
+   "gz": 622
+  },
+  {
+   "path": "data_json/menus/swos2020/customChallengesNewOrLoadMenu.json",
+   "size": 3887,
+   "sha256": "6de028e81d58fda122ca83af4f0fd602a9d0f294702a7da6e9edcc832360cd33",
+   "gz": 628
+  },
+  {
+   "path": "data_json/menus/swos2020/customChallengesSelectSCNMenu.json",
+   "size": 41830,
+   "sha256": "20a1bb296e291caa52df08ad5e3e349ab22b4d50c17063a84fffa91d6aeb7f62",
+   "gz": 1475
+  },
+  {
+   "path": "data_json/menus/swos2020/customChallengesSentOffInjuryNewMenu.json",
+   "size": 68335,
+   "sha256": "0c206f4be33ae22c9b8c9fe6d1c6b5aff457b68e2f2228a3bb530dedeb340f98",
+   "gz": 2224
+  },
+  {
+   "path": "data_json/menus/swos2020/customChallengesSortByMenu.json",
+   "size": 4697,
+   "sha256": "d4e7bdedac4d1b0548cb63da537d40b34dfaef81be2d4388f8b48cc45ecd4511",
+   "gz": 613
+  },
+  {
+   "path": "data_json/menus/swos2020/customTacticsWarningMenu.json",
+   "size": 3658,
+   "sha256": "40e649b6b234fa29503cc993ee22334d2900dc16020ca421cbef1c98b56b8777",
+   "gz": 675
+  },
+  {
+   "path": "data_json/menus/swos2020/hostGameMessageMenu.json",
+   "size": 4638,
+   "sha256": "d07752a80078298c0a18c1e13477743b05c99c8380ffe0a1c6185f90ed9c6f6b",
+   "gz": 608
+  },
+  {
+   "path": "data_json/menus/swos2020/leaderboardMenu.json",
+   "size": 29869,
+   "sha256": "de0abc74b25fb2f46dc9177cb247e6dc8ddf421ba856323562f455a4710e27b4",
+   "gz": 1601
+  },
+  {
+   "path": "data_json/menus/swos2020/leagueInfo1Menu.json",
+   "size": 3917,
+   "sha256": "98c0ab1c57cb765980499afe2f0a7f2150044bb7b763e48f56345e35471678d7",
+   "gz": 617
+  },
+  {
+   "path": "data_json/menus/swos2020/leagueInfo2Menu.json",
+   "size": 7026,
+   "sha256": "46b400f44fd17236fd3c5f4be56bced35d3467b0de310971345e00c14a08f12b",
+   "gz": 778
+  },
+  {
+   "path": "data_json/menus/swos2020/leagueInfoMainMenu.json",
+   "size": 3925,
+   "sha256": "bfa30ba068bde6bc6562c815e365babad87c1ea7fe7a48d315275d196e5867aa",
+   "gz": 613
+  },
+  {
+   "path": "data_json/menus/swos2020/leagueInfoViewMenu.json",
+   "size": 72068,
+   "sha256": "58d3d8577457c708e678870cf0ea9bdf9ac457f7dade06dae03be952f535ff2d",
+   "gz": 2558
+  },
+  {
+   "path": "data_json/menus/swos2020/logInMenu.json",
+   "size": 10183,
+   "sha256": "f6481e39cd275ce9d044346ccdc0c3783f4f5094376a0112fc9530d8325cf24d",
+   "gz": 1027
+  },
+  {
+   "path": "data_json/menus/swos2020/mLogReaderMenu.json",
+   "size": 50630,
+   "sha256": "c2ca9923e037a658f9748741ef70db16ba340b52371e2414effc95c95739ea99",
+   "gz": 1517
+  },
+  {
+   "path": "data_json/menus/swos2020/mLogStatsMenu.json",
+   "size": 16984,
+   "sha256": "94c526c87a20995f331e11739ff395e2f3ebfb44e82d1d70de2a726bfbf9cb81",
+   "gz": 926
+  },
+  {
+   "path": "data_json/menus/swos2020/mLogTickerMenu.json",
+   "size": 14427,
+   "sha256": "61d6f5624ab91663e0c50ab694b09f8a5d7173980de61d2689d732429ed9e64f",
+   "gz": 1064
+  },
+  {
+   "path": "data_json/menus/swos2020/matchInfoMenu.json",
+   "size": 6203,
+   "sha256": "969da6322d99cd12bb02b42b85875ef6a95f866047ef15cafc8d071159fdacb1",
+   "gz": 772
+  },
+  {
+   "path": "data_json/menus/swos2020/matchMakingMenu.json",
+   "size": 36645,
+   "sha256": "7a40b3ac2e115a8d0368f4fd62352b518def363783e5effa172a731c38e5b976",
+   "gz": 1955
+  },
+  {
+   "path": "data_json/menus/swos2020/matchViewMenu.json",
+   "size": 40714,
+   "sha256": "a4434f27df806d55b2c61a3463f63fc8e3cd1ae88c8b6669db2db5f14b32cee2",
+   "gz": 1608
+  },
+  {
+   "path": "data_json/menus/swos2020/messageMenu.json",
+   "size": 4314,
+   "sha256": "275913afb1c65bc9f099f8d93c6c147eaa5956610b6c8bed972ac0bd87fa25be",
+   "gz": 681
+  },
+  {
+   "path": "data_json/menus/swos2020/mmSettingsMenu.json",
+   "size": 12204,
+   "sha256": "41f2a0d36bac1e80d738ee12a7b09a6e93f57edce233a1c5d9cb1bc571816ca3",
+   "gz": 1186
+  },
+  {
+   "path": "data_json/menus/swos2020/mpGameSetupMenu.json",
+   "size": 33532,
+   "sha256": "745c8bd67942119cec39ee279bf5255852a531a6605526d454f71ef38020c5b0",
+   "gz": 2414
+  },
+  {
+   "path": "data_json/menus/swos2020/mpWaitingMenu.json",
+   "size": 3373,
+   "sha256": "30e522ae8b05ceef8bb55e0d5e54fa78bd26dc1330a5170fc7ed77836bce69ed",
+   "gz": 598
+  },
+  {
+   "path": "data_json/menus/swos2020/myFriendlyStatsMenu.json",
+   "size": 43133,
+   "sha256": "ea7e8cfd66435b5996dac3c5589e248487bce327db573e1754871fada494335f",
+   "gz": 1609
+  },
+  {
+   "path": "data_json/menus/swos2020/myRankedStatsMenu.json",
+   "size": 43121,
+   "sha256": "e7a3c57f5fdc33e3068b825058c0c2a8c11f5d8411d3dcbf677cfd7ad274f574",
+   "gz": 1601
+  },
+  {
+   "path": "data_json/menus/swos2020/newsMenu.json",
+   "size": 22535,
+   "sha256": "20fad27af26e1e95c9eaf88e76e7fbb811b6f0f07688147c7101678cd8191409",
+   "gz": 1504
+  },
+  {
+   "path": "data_json/menus/swos2020/openLobbyMenu.json",
+   "size": 4484,
+   "sha256": "f13dc70e47306461fd493cdb511ecee778fc74da732fe15fca321c51a09ff2ef",
+   "gz": 741
+  },
+  {
+   "path": "data_json/menus/swos2020/rankingMenu.json",
+   "size": 71170,
+   "sha256": "c2b8d2445f756482145d2a845d789814f1c556210c6525288cacfe02e6f76487",
+   "gz": 2467
+  },
+  {
+   "path": "data_json/menus/swos2020/rankingsMenu.json",
+   "size": 3453,
+   "sha256": "6c00f8f3d79a16640900d347b252a411449d701d507bb78442f529c364ad35f0",
+   "gz": 611
+  },
+  {
+   "path": "data_json/menus/swos2020/rateHighlightsMenu.json",
+   "size": 19105,
+   "sha256": "ab92d5b330c0b3645648af5befe11881169258f691b928ba28ea1659a6f5fa43",
+   "gz": 1293
+  },
+  {
+   "path": "data_json/menus/swos2020/replaysControlsMenu.json",
+   "size": 10522,
+   "sha256": "c6379613db558329dfa29a179acd5d9dd966359966f5e75a410e0540dc646211",
+   "gz": 881
+  },
+  {
+   "path": "data_json/menus/swos2020/replaysMainMenu.json",
+   "size": 4119,
+   "sha256": "42b03216d9b112f5c7b7b8b4d2b82922a927c1e189be3b6eb8cfab3ac9fefb3f",
+   "gz": 636
+  },
+  {
+   "path": "data_json/menus/swos2020/scenarioCompletionMenu.json",
+   "size": 15799,
+   "sha256": "e5d4d151c9f401c58a62756ef1cebbda28de78525752a447b8fa4af1743dac58",
+   "gz": 898
+  },
+  {
+   "path": "data_json/menus/swos2020/scenarioModeMainMenu.json",
+   "size": 12253,
+   "sha256": "f0399f8164bb41936c607e2012e8c83e61946d682ee60482489c11531b04dc93",
+   "gz": 994
+  },
+  {
+   "path": "data_json/menus/swos2020/scenarioOnlineStatsMenu.json",
+   "size": 15711,
+   "sha256": "4ac280a99ec234566aa1b4c450b35d7a0db139a6f6a865493d7618ec40226ba0",
+   "gz": 894
+  },
+  {
+   "path": "data_json/menus/swos2020/selectCategoryMenu.json",
+   "size": 6799,
+   "sha256": "f37c5277b38d2e0e27eabe6ca326beba8fb4334b654c0d07ef7fc694b6e2c6a8",
+   "gz": 758
+  },
+  {
+   "path": "data_json/menus/swos2020/selectFunCupTeams.json",
+   "size": 4911,
+   "sha256": "aecf07336a51509aa5636e8f1bf7199d59389b5e1cdfc172808cd79a103d4643",
+   "gz": 597
+  },
+  {
+   "path": "data_json/menus/swos2020/selectMyCustomTeams.json",
+   "size": 3497,
+   "sha256": "be1a63cbf6ad81d2ab0e932df0e66128154b76ee9943370e50413cc54b91d0a2",
+   "gz": 584
+  },
+  {
+   "path": "data_json/menus/swos2020/selectScenarioActionMenu.json",
+   "size": 5856,
+   "sha256": "0fe48f3b95e2df2441a16347a79f27e1b22673cd60c23762c132a3fce00d8da3",
+   "gz": 849
+  },
+  {
+   "path": "data_json/menus/swos2020/selectSpeedrunDifficultyCardMenu.json",
+   "size": 2996,
+   "sha256": "8b67afa9a6240742a2e5271473848d041b1472c71b728b034c03c98ac312e5e6",
+   "gz": 591
+  },
+  {
+   "path": "data_json/menus/swos2020/selectSpeedrunDifficultyMenu.json",
+   "size": 8095,
+   "sha256": "abec0ecb9f353508484f103f043c6256fe6eb95d8e625a0e2415d54f3fff6a04",
+   "gz": 940
+  },
+  {
+   "path": "data_json/menus/swos2020/selectUniformMenu.json",
+   "size": 22240,
+   "sha256": "8442242f79e562a848fe8bea6eeddda210f2a96f36c27aa0f915972a3eaa9bca",
+   "gz": 1495
+  },
+  {
+   "path": "data_json/menus/swos2020/shareHighlightsMenu.json",
+   "size": 19984,
+   "sha256": "50076308d64d4c54a1264c72de34589bc8dfb9fd9119f4821ebd07a4feb71a32",
+   "gz": 1221
+  },
+  {
+   "path": "data_json/menus/swos2020/speedrunMainMenu.json",
+   "size": 8045,
+   "sha256": "7a9ab41079e12420a5f0b4665d15edd4440306dad699010b31a84d78ded76f1a",
+   "gz": 892
+  },
+  {
+   "path": "data_json/menus/swos2020/swosGaloreMenu.json",
+   "size": 4090,
+   "sha256": "7a0a7a0d6d5d50ba8c14ec8c8f08d2e9a854f20b2d43cdab3abf18ebae3e824c",
+   "gz": 646
+  },
+  {
+   "path": "data_json/menus/swos2020/tournaInfoMenu.json",
+   "size": 23102,
+   "sha256": "850dbf95d2a62c1acfa2f807f20ee70c2bf8619ece914459d7d1b230aab86d50",
+   "gz": 1327
+  },
+  {
+   "path": "data_json/menus/swos2020/viewHighlightMenu.json",
+   "size": 5157,
+   "sha256": "40dad847e9c824c284e72464ad74700cff4c7318a98632ea4ebc1d73a583b581",
+   "gz": 723
+  },
+  {
+   "path": "data_json/menus/swos2020/viewMyRecordsMenu.json",
+   "size": 18783,
+   "sha256": "e09fbbd986415aaedae1d59038c815ff75d69556410f34617b34707ab5429866",
+   "gz": 1289
+  },
+  {
+   "path": "data_json/tactics/343.json",
+   "size": 3347,
+   "sha256": "fd35aa98117f6c9589367cb310c10c9793d60788690509e38afcfca8912ef459",
+   "gz": 742
+  },
+  {
+   "path": "data_json/tactics/343_dos.json",
+   "size": 3347,
+   "sha256": "209bd07fe82c489ce166f96fd8de84036cd104c733ed39f921ac770ee816bfea",
+   "gz": 742
+  },
+  {
+   "path": "data_json/tactics/343_original.json",
+   "size": 3347,
+   "sha256": "209bd07fe82c489ce166f96fd8de84036cd104c733ed39f921ac770ee816bfea",
+   "gz": 742
+  },
+  {
+   "path": "data_json/tactics/352.json",
+   "size": 3343,
+   "sha256": "b2e4840590252afef6e122486eb6220cce8a12ed913fc6d48b9e8e2e91e1b698",
+   "gz": 770
+  },
+  {
+   "path": "data_json/tactics/424.json",
+   "size": 3343,
+   "sha256": "5f4506a5aa9c97a69eccc9c74122dad951b635410a0377336f4cc9021e38c311",
+   "gz": 790
+  },
+  {
+   "path": "data_json/tactics/433.json",
+   "size": 3347,
+   "sha256": "2f6da82f5be825f2367f2cbbc70d83b36359684051ca0c0be4f692432f48b8ef",
+   "gz": 773
+  },
+  {
+   "path": "data_json/tactics/433_dos.json",
+   "size": 3347,
+   "sha256": "69c7a9918c5de27a1a9bd4ce84c1b9755864db0cadf66e133bb334c86815ec24",
+   "gz": 777
+  },
+  {
+   "path": "data_json/tactics/433_original.json",
+   "size": 3347,
+   "sha256": "82a5fab6246419ec59819a69bc7dc13ab33a37ae09709f38dbc453503cfbc24d",
+   "gz": 774
+  },
+  {
+   "path": "data_json/tactics/442.json",
+   "size": 3347,
+   "sha256": "10e1e92357de41ab4b28a2227dfeb5da41d4c470c58e3a9b2fec0920c21dbce0",
+   "gz": 773
+  },
+  {
+   "path": "data_json/tactics/442_dos.json",
+   "size": 3347,
+   "sha256": "900c8709ff13d4b2ba90d9a1cb975780480934ae304d9591954db60fccf104b2",
+   "gz": 763
+  },
+  {
+   "path": "data_json/tactics/442_original.json",
+   "size": 3347,
+   "sha256": "7c47674ed17ce98bb2837faae5d6ac6cce721e3fe55e19da373d00298fcb565c",
+   "gz": 774
+  },
+  {
+   "path": "data_json/tactics/451.json",
+   "size": 3343,
+   "sha256": "de4d175d52d3fc574a0324cb60b643a3c42c1188b99b56da2f81778c8570c97a",
+   "gz": 778
+  },
+  {
+   "path": "data_json/tactics/523.json",
+   "size": 3343,
+   "sha256": "b03afca5a7b4aeae5c8816bc52ae94dcccb8f12ed5cfc09b825c0d6d7b5678db",
+   "gz": 810
+  },
+  {
+   "path": "data_json/tactics/532.json",
+   "size": 3343,
+   "sha256": "0623683e32aece37edae3b541ccc26e6ad0ec11c14ce340d30a7295c5137f48d",
+   "gz": 769
+  },
+  {
+   "path": "data_json/tactics/541.json",
+   "size": 3345,
+   "sha256": "ded9d469b2e33b6c117d143e60b2247733bf3e9b349b16dd9f2dd45998639ad5",
+   "gz": 814
+  },
+  {
+   "path": "data_json/tactics/Attack.json",
+   "size": 3348,
+   "sha256": "1cbeb125b735c33b4c389e3aaaf5d06d854547639457d3561a8681e04dd54783",
+   "gz": 779
+  },
+  {
+   "path": "data_json/tactics/Defend.json",
+   "size": 3348,
+   "sha256": "a86fe7806ad17010cef432e64c3a250cb74e2f0296a0c2ee4d09ffe07d564c72",
+   "gz": 701
+  },
+  {
+   "path": "data_json/tactics/Sweep.json",
+   "size": 3349,
+   "sha256": "a9e2a6d3e3a3ed5f913e58b5748bb58d79cdf8fea574352142b28ab5dd521391",
+   "gz": 763
+  },
+  {
+   "path": "data_json/tactics/Sweep_dos.json",
+   "size": 3349,
+   "sha256": "d2162b4bf93461f48ca368647de409440a759dd58a066929ddf29da6009a247e",
+   "gz": 754
+  },
+  {
+   "path": "data_json/tactics/Sweep_original.json",
+   "size": 3349,
+   "sha256": "1f8210edd6bffcfd398ecb0b27e93482780a24e2b12a66f4b71aec293b887880",
+   "gz": 764
+  },
+  {
+   "path": "data_json/translations/de.json",
+   "size": 45016,
+   "sha256": "23de2f1810646c7c1ab80a595f0c04e1ce1d21071c8a3e9b800862a68813990c",
+   "gz": 12695
+  },
+  {
+   "path": "data_json/translations/en.json",
+   "size": 44359,
+   "sha256": "a05442daa3350794abce786db2e81f31078db2848273404b820cea3142d6b832",
+   "gz": 12449
+  },
+  {
+   "path": "data_json/translations/es.json",
+   "size": 45349,
+   "sha256": "c811c34db87b89bce7c7ead3121c0daaaa1bda1da8806274735bdd3802823a51",
+   "gz": 12597
+  },
+  {
+   "path": "data_json/translations/fr.json",
+   "size": 45987,
+   "sha256": "0efbb08953de206e4ee03d82c5963be821e022074f5a5264ee341e4c90e6a97d",
+   "gz": 12783
+  },
+  {
+   "path": "data_json/translations/it.json",
+   "size": 45037,
+   "sha256": "0c040ba69d725e339ecc26f526649f057695add96be1051d7d984ee92144128a",
+   "gz": 12515
+  },
+  {
+   "path": "data_json/translations/nl.json",
+   "size": 43878,
+   "sha256": "669841abaedd12f6e88b1c285b669d2d01cc5487ae5c0743c63aa8892a36b4cf",
+   "gz": 12394
+  },
+  {
+   "path": "data_json/zones/2627.json",
+   "size": 19902,
+   "sha256": "ddc5fe5a68d3b5f3e9cf2decbe60dbbb6efbc660e6e33c57b80afa27abf38882",
+   "gz": 2636
+  },
+  {
+   "path": "grafs/LOADER76.RAW",
+   "size": 3836,
+   "sha256": "d877f9def72d190207668bd70ed5b7de77c1f0b0fe1fe05f65278d91fb440a5b",
+   "gz": 3259
+  },
+  {
+   "path": "grafs_aga/LOADER76.RAW",
+   "size": 5413,
+   "sha256": "ad3dfb44a04254d5de60e5d5a10690efc9444e4ba9c3a1fffbfe8830b6880143",
+   "gz": 4336
+  },
+  {
+   "path": "grafs_aga/POWERED.RAW",
+   "size": 10887,
+   "sha256": "d465a1a3b479a46992394cc810abfc00a4fddfd6e7697ae8a6ade22bf2225b12",
+   "gz": 9806
+  },
+  {
+   "path": "grafs_aga/SWOSUNTD.RAW",
+   "size": 5421,
+   "sha256": "48941d48dd8d624c8b462dae40eb710ef242873d05f1ce40f3365776131abbba",
+   "gz": 4416
+  },
+  {
+   "path": "mods/challenge-collection/mod.json",
+   "size": 389,
+   "sha256": "bc811d8fdfb61f50932ce6e26419be441c04f672762cfa15b225d1eceed017df",
+   "gz": 299
+  },
+  {
+   "path": "mods/challenge-collection/data_json/challenges/collection.json",
+   "size": 4966,
+   "sha256": "fcb4262b731b88e120c6778e8e4bdd8c8db577d4dc9dcce0b35a27948bf6ffc6",
+   "gz": 1523
+  },
+  {
+   "path": "mods/challenges/mod.json",
+   "size": 331,
+   "sha256": "75adb123b2f3034e907511492ef1b76f1c5785b16b405bedd36d3ee716e6e48f",
+   "gz": 242
+  },
+  {
+   "path": "mods/challenges/pixmaps.txt",
+   "size": 6936,
+   "sha256": "22c6792972aec14af8267ff5c0634e37f206d4dde69b1309d2b768dbff6bb3f1",
+   "gz": 801
+  },
+  {
+   "path": "mods/challenges/data_json/menus/challenges/challengeInfo.json",
+   "size": 7466,
+   "sha256": "e360b5e682bca23bf4702f5fa233c59c6bb2fd5a6eafa9d15ce36fa8a2e6c215",
+   "gz": 673
+  },
+  {
+   "path": "mods/challenges/data_json/menus/challenges/challengeRetry.json",
+   "size": 1734,
+   "sha256": "f7361f814627b704c0d14deea1e99f5cc35d08d7977853cebddf28965f46e426",
+   "gz": 489
+  },
+  {
+   "path": "mods/challenges/data_json/menus/challenges/challengesMenu.json",
+   "size": 7495,
+   "sha256": "d95cd6824cc7d01e55856686cdc96fc6ceafa146340dfa5610170ebf560689b9",
+   "gz": 696
+  },
+  {
+   "path": "mods/challenges/data_json/menus/challenges/customChallengesEditMenu.json",
+   "size": 28185,
+   "sha256": "00315109ff67ed80a923178354b776a39c226eef6e7cdee60eafa2c62d50d925",
+   "gz": 2026
+  },
+  {
+   "path": "mods/challenges/data_json/menus/challenges/customChallengesSentOffInjuryNewMenu.json",
+   "size": 65885,
+   "sha256": "1a3cb232409207e35ff3f0a16866491bc5b79924399b521a2dee3ae6649ecf56",
+   "gz": 2183
+  },
+  {
+   "path": "mods/challenges/data_json/menus/challenges/customChallengesSortByMenu.json",
+   "size": 4520,
+   "sha256": "37c64a5d65f8faf7247a3325e4bfc50e3ded9a71697d057e2b90dcc7aa86e393",
+   "gz": 616
+  },
+  {
+   "path": "mods/classics/mod.json",
+   "size": 687,
+   "sha256": "fd78bf41e8ac78da622873b95e68b6eddb2427c290c0f7e95ff3588fc342ef8a",
+   "gz": 421
+  },
+  {
+   "path": "mods/classics/classic/club/CL1992.DIY",
+   "size": 68777,
+   "sha256": "03224433b6cd35ade2f3d96f05fca5a07b6282ac06b58726d95d8a26db34e321",
+   "gz": 6337
+  },
+  {
+   "path": "mods/classics/classic/club/CL1993.DIY",
+   "size": 68737,
+   "sha256": "b6c6f869dfa8b5e9731c36c302f3bc7649caa23278396ef131f0a7a79eeb6ca5",
+   "gz": 6511
+  },
+  {
+   "path": "mods/classics/classic/club/CL1994.DIY",
+   "size": 110949,
+   "sha256": "d14c78e1ff817604e8dfed949a047b31329667f311898777a7b7b1d111535086",
+   "gz": 9590
+  },
+  {
+   "path": "mods/classics/classic/club/CL1995.DIY",
+   "size": 111084,
+   "sha256": "85b514bb1074c3668395b33a892b399cf195508834c9b7d62953fe9f250386b5",
+   "gz": 9583
+  },
+  {
+   "path": "mods/classics/classic/club/FIFA95.DIY",
+   "size": 277477,
+   "sha256": "68549c2966fcd9487477760b72764d2eebabc1d821a43a90988402e26b1d826d",
+   "gz": 17344
+  },
+  {
+   "path": "mods/classics/classic/club/LP1998.DIY",
+   "size": 110753,
+   "sha256": "ec9b89629c1194d69f26198202c04b43e17206722188c6dbf689af5601b14c2b",
+   "gz": 9074
+  },
+  {
+   "path": "mods/classics/classic/club/PD1993.DIY",
+   "size": 121369,
+   "sha256": "6045b767190556ad17381a1696778398b66c49f01ba073fe47ecd4f90902da28",
+   "gz": 9930
+  },
+  {
+   "path": "mods/classics/classic/club/UC1991.DIY",
+   "size": 68790,
+   "sha256": "2d3496cfa9330f3ec237c2302757d53223401f29b564befc0376cd62a63bfa00",
+   "gz": 6277
+  },
+  {
+   "path": "mods/classics/classic/club/index.json",
+   "size": 629,
+   "sha256": "363875d37f03a8b76b52c268908894cab13f8cbcf74eaa18ee73d387933d790f",
+   "gz": 257
+  },
+  {
+   "path": "mods/classics/classic/continental/AC2021.DIY",
+   "size": 153422,
+   "sha256": "3d6220c594645417f5c05abdecd16e2ecf0bbb554dadddf5064e7bf77a7cea6f",
+   "gz": 12168
+  },
+  {
+   "path": "mods/classics/classic/continental/CA2021.DIY",
+   "size": 79223,
+   "sha256": "a922694761ae9fa02a3ded9a442a30a8eb5b1da658ef9309676514b823745487",
+   "gz": 6826
+  },
+  {
+   "path": "mods/classics/classic/continental/CN1994.DIY",
+   "size": 89967,
+   "sha256": "805f866a93fc63dadcfbf924384c6df9fcc25ebf620faaf16ff82ecbaeace6a5",
+   "gz": 8332
+  },
+  {
+   "path": "mods/classics/classic/continental/GC2021.DIY",
+   "size": 111094,
+   "sha256": "cd8399e392d05e6d1c1631bcd3660407b4898a23c9c8b0a4a05c4d3895f11eb4",
+   "gz": 9208
+  },
+  {
+   "path": "mods/classics/classic/continental/index.json",
+   "size": 350,
+   "sha256": "e4b5f13e2700847608aa298d02e1d7a31eeb5785490aa1a584e0c7f08581ee5d",
+   "gz": 203
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC1960.DIY",
+   "size": 45069,
+   "sha256": "87a8028f0fefa4ec572a319e71ba534f1eeec2c273c008146ac6f20f6bbee8bc",
+   "gz": 4224
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC1964.DIY",
+   "size": 44924,
+   "sha256": "580faa0ce695dea4ba66d2d48b507f269bdee61e1134b151fdbef0eefa34a013",
+   "gz": 4095
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC1968.DIY",
+   "size": 45072,
+   "sha256": "7ec62dcfcd16b6b8daaa7a422a47d4c15bc30d431ea76292b8ed5a88cbcd2fef",
+   "gz": 4311
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC1972.DIY",
+   "size": 44968,
+   "sha256": "fdef207eb9d7c00b21d67f8a9d410b9d6c32e9f676bd424b9df64ef187081c71",
+   "gz": 4135
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC1976.DIY",
+   "size": 45000,
+   "sha256": "13f6e3cf6aaad233a4e5898d9fb1b3d912a6f5dc50a58569714d014e149291a1",
+   "gz": 4291
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC1980.DIY",
+   "size": 68700,
+   "sha256": "56555c7ce21090a9a7b2461b5d02118c9bd53ab6ffc598d206164c8dc68fe5ab",
+   "gz": 6326
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC1984.DIY",
+   "size": 68619,
+   "sha256": "7e13e3cf60819d0762ead7d57b2369dfb866ba84591f8c8fd44837250b644970",
+   "gz": 6287
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC1988.DIY",
+   "size": 68663,
+   "sha256": "7628bd4ca2d200cf99343e355742cd126391b1fc1dcaa01b9b41aa8e6052ef06",
+   "gz": 6373
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC1992.DIY",
+   "size": 68621,
+   "sha256": "ca4d39d82cb2d1b7475ccf1cea8fac80884e82fca0a94dc2415e544bab21b02d",
+   "gz": 6285
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC1996.DIY",
+   "size": 110727,
+   "sha256": "5e305e81457efa98838ce78b790a9d0736c934ceed889873defd60913cd47a31",
+   "gz": 9467
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC2000.DIY",
+   "size": 110757,
+   "sha256": "176f1a536bdcf99ad26f048caf9722b569f918e620d21a5454ccf2fc813d75c9",
+   "gz": 9622
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC2004.DIY",
+   "size": 110851,
+   "sha256": "c18899c7489b758837a8bea12fafe3a58bc878f0721c0f4bd73b31573cc48ac5",
+   "gz": 9581
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC2008.DIY",
+   "size": 110919,
+   "sha256": "1c7e57abd7485caecd5bb9f467ea0d482a0e32272b935002c4c4b923f5f0cf2e",
+   "gz": 9576
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC2012.DIY",
+   "size": 110833,
+   "sha256": "3cebcf1b7d90612b5eee20874c092e7995056f5f0716aaa4158a11f05fdf03aa",
+   "gz": 9538
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC2016.DIY",
+   "size": 152876,
+   "sha256": "b097b2b9b27800c734056f0908d5a450e4918e5995b7e7fc68bb8e7205e16b22",
+   "gz": 12520
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC2020.DIY",
+   "size": 152955,
+   "sha256": "aad283478fff7586c5f36baa847dce7945fe759927fbd5d0b6e322c57589a732",
+   "gz": 12485
+  },
+  {
+   "path": "mods/classics/classic/uefa/EC2024.DIY",
+   "size": 152929,
+   "sha256": "c0b98d0da797ee13ac7e4b3acbad95254d2ac12fe1954e92f21af1262849f15d",
+   "gz": 13258
+  },
+  {
+   "path": "mods/classics/classic/uefa/WE2022.DIY",
+   "size": 111013,
+   "sha256": "f3e2172fb26bbfe71df9ff16c2e500dfe271444ba1a89a38df920ccd0c725974",
+   "gz": 8886
+  },
+  {
+   "path": "mods/classics/classic/uefa/index.json",
+   "size": 1194,
+   "sha256": "d7756c85425e7af32c18e62d1ed6534ea217142db6930d5ef1f573501cc30bb4",
+   "gz": 243
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC1930.DIY",
+   "size": 89875,
+   "sha256": "51ee5f996d4b0f6e6c3c3f0e7aa2f6aaed0ff4588e2b8b0595ffae72583ebe8e",
+   "gz": 7706
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC1934.DIY",
+   "size": 110750,
+   "sha256": "f5eee05ba5f8436fbb8da1ae9d782b59744532668a00e714633d993da0183bc5",
+   "gz": 9140
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC1938.DIY",
+   "size": 110779,
+   "sha256": "97c1043ccd8705d2df03ebaad82b23b5ce946d4db0edab966d56bbc85cf8c6b2",
+   "gz": 9203
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC1950.DIY",
+   "size": 110830,
+   "sha256": "2c8c0d8e57fef51e8f261fe124472227051b6bd919b1532adc5a55a8bab9816d",
+   "gz": 9273
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC1954.DIY",
+   "size": 110732,
+   "sha256": "7d243feac253ce35e654de05d35b10238ab3cd05499e4efd2b661dedc4cd6d8a",
+   "gz": 9285
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC1958.DIY",
+   "size": 110772,
+   "sha256": "fbf899747efb9b943c081c653c2b8957720722b452abfd275e4915074aca9651",
+   "gz": 9309
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC1962.DIY",
+   "size": 110787,
+   "sha256": "05c8f314931f9825927b753dab299a3fcbfc963f64bd2c739a6cf39a1315294f",
+   "gz": 9278
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC1966.DIY",
+   "size": 110777,
+   "sha256": "20018cdf58cd8b1b0ece1f2e0acc2cb87cf0f87f0eab45cac5be558832f65c0c",
+   "gz": 9315
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC1970.DIY",
+   "size": 110888,
+   "sha256": "2caf1aed6eac59dc3bbae5c20434e388cd37d375d9b6d9cbf05ec61ee08723dc",
+   "gz": 9470
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC1974.DIY",
+   "size": 110914,
+   "sha256": "6eb0649d09bc5e327e1750019ef1d7744b4591a2b6c081a0b645d277f4ba4d7a",
+   "gz": 9481
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC1978.DIY",
+   "size": 110851,
+   "sha256": "0833784b43184a6df7facaf3525ed4ba994c2879d348ca3231b428122d6d4e07",
+   "gz": 9418
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC1982.DIY",
+   "size": 153090,
+   "sha256": "13506033bc7e1e28b06f02d82665e0081b4f453a5851ea894dbe12442f326011",
+   "gz": 12620
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC1986.DIY",
+   "size": 152987,
+   "sha256": "708fddf4a54a951c950c4f88e60fb5078b8259646bc192ddc1a9c34147db941d",
+   "gz": 12484
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC1990.DIY",
+   "size": 153089,
+   "sha256": "63b602e2a1a22a4c44bd73735b4f94ee5fd1f2195ce6fb7775791dca4f0d05ad",
+   "gz": 12658
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC1994.DIY",
+   "size": 153140,
+   "sha256": "51f9c23785d7c4777bf5cb4cbea2a5177f6354a6f727fea0be471735d64e477f",
+   "gz": 12574
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC1998.DIY",
+   "size": 195303,
+   "sha256": "b6a6187faee6c0b2f710025a9cf692e812d436b855595f90ab31fd46d1e1b844",
+   "gz": 15901
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC2002.DIY",
+   "size": 195120,
+   "sha256": "5919be97fb39eacfc3adfdeede8021d25a2f82d94ac91a523db590933fa35817",
+   "gz": 15751
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC2006.DIY",
+   "size": 195291,
+   "sha256": "21bf9242e42d187a51528884e1e3c6e4fcf9ff5f38a7ce5dc6b4bdb663dd8d81",
+   "gz": 15761
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC2010.DIY",
+   "size": 195224,
+   "sha256": "f8fec4fd7583583e41b33df3a00c6be3c98c1a8cc71a48d22c21ba53d4e448b2",
+   "gz": 15718
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC2014.DIY",
+   "size": 195256,
+   "sha256": "f0cf1fcd130ef9bd945ec1dcb6c5a9302f2cfc847b40a27fc07379ddb1810ee5",
+   "gz": 15744
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC2018.DIY",
+   "size": 195326,
+   "sha256": "6d2eee9acfed004b4d1a6e3abc83b810a4531d8b04a49872d6fbbbeeee074fbf",
+   "gz": 15548
+  },
+  {
+   "path": "mods/classics/classic/worldcup/WC2026.DIY",
+   "size": 279912,
+   "sha256": "6048c332949ae26579a9769e38d87cf8cc1d6e1d6a5893c7746ba67aa421c23a",
+   "gz": 23316
+  },
+  {
+   "path": "mods/classics/classic/worldcup/index.json",
+   "size": 1552,
+   "sha256": "6ffe1cee0710d025aba43b76cd0a53a90332f3a89ae650317a6c338fc18b803d",
+   "gz": 275
+  },
+  {
+   "path": "mods/classics/data_json/menus/classics/kindMenu.json",
+   "size": 1982,
+   "sha256": "dcd0577dc6a3aa2ed3d4c55dcb61ed5bff46d89050484cbe4d114b880fbabf7a",
+   "gz": 521
+  },
+  {
+   "path": "mods/classics/data_json/menus/classics/listMenu.json",
+   "size": 15767,
+   "sha256": "1cc4a7c777cddabd58c6d23e20dfe622c0ba0fbff462d24ca38eb6f97677366a",
+   "gz": 971
+  },
+  {
+   "path": "mods/classics/data_json/menus/classics/nationalMenu.json",
+   "size": 2455,
+   "sha256": "079f33738d7a8c4a3ec34cd456eecbbea0269583e72f89824bdca12b72d073bb",
+   "gz": 569
+  },
+  {
+   "path": "mods/classics/data_json/menus/classics/teamsMenu.json",
+   "size": 30801,
+   "sha256": "e6ebfdcbcb7d45256006559410f55bb3d4ae805cc8d5f4fd65db0879152d1a67",
+   "gz": 1593
+  },
+  {
+   "path": "mods/euro36/mod.json",
+   "size": 522,
+   "sha256": "2daea1042887085a2e6db2c56444386f8584d30eb8c248a1cec6983256a1e972",
+   "gz": 344
+  },
+  {
+   "path": "mods/hair/mod.json",
+   "size": 380,
+   "sha256": "bf8d75efdd9a009617c203abfb1e80cd0cf63a130cc7e142af1df7eaa75827f0",
+   "gz": 284
+  },
+  {
+   "path": "mods/practice/mod.json",
+   "size": 484,
+   "sha256": "9dfb9460f81f5ef650d172bafb0b929cddaaa5a9d46dc824837015e594a04fa8",
+   "gz": 309
+  },
+  {
+   "path": "mods/practice/pixmaps.txt",
+   "size": 36681,
+   "sha256": "8bcc47d4c2b78311825ada3a3c673b16eb0f22797a9e2ee0813f58f95ab7818e",
+   "gz": 2138
+  },
+  {
+   "path": "mods/practice/data_json/menus/practice/onlineCustomTeamPrompt.json",
+   "size": 2460,
+   "sha256": "09ad0e0eb95917155d1299686199df8504f8371bada83620ef8c27e9c131f950",
+   "gz": 678
+  },
+  {
+   "path": "mods/practice/data_json/menus/practice/practiceMenu.json",
+   "size": 4301,
+   "sha256": "bac521c15cb9fbb82b9b72ec9e243f76e80f5095e017d17be3b4577115cb960e",
+   "gz": 791
+  },
+  {
+   "path": "mods/practice/data_json/menus/practice/practiceSettingMenu.json",
+   "size": 14807,
+   "sha256": "3a8c8e18d25e81839d1185efb28cc941d923ced36e36f20871f57b6d5fd113a7",
+   "gz": 1297
+  },
+  {
+   "path": "mods/practice/data_json/menus/practice/shootoutTeamsMenu.json",
+   "size": 7733,
+   "sha256": "34cbef9768adcb5029c479d222083518857962c6a684074285f6cfc0bdc61554",
+   "gz": 1027
+  },
+  {
+   "path": "mods/practice/data_json/menus/practice/teamTrainingControlsMenu.json",
+   "size": 14870,
+   "sha256": "be7816e9570ef70bc6bee8c4a6e1d05c8128533b9abf1b56b28de7e67012dc92",
+   "gz": 1040
+  },
+  {
+   "path": "mods/speedrun/mod.json",
+   "size": 330,
+   "sha256": "f846a726eb5429fb97852541ee1ad2f78452f158abe360298551bfabca949278",
+   "gz": 246
+  },
+  {
+   "path": "mods/speedrun/pixmaps.txt",
+   "size": 12424,
+   "sha256": "734313ed0389d11b7dffb53e975baa21cb553ef8e9c223c9f67e39af1d5abdea",
+   "gz": 1846
+  },
+  {
+   "path": "mods/speedrun/data_json/menus/speedrun/difficultySettingMenu.json",
+   "size": 2766,
+   "sha256": "16b0e48839798c8235229fe6b53c82cf7c9b5dd167113c6e188028b57c0771e5",
+   "gz": 651
+  },
+  {
+   "path": "mods/speedrun/data_json/menus/speedrun/retryExitMenu.json",
+   "size": 1363,
+   "sha256": "43fd7448116faae6bba9cb56b16a1f2bd79afdf08eb33d169bba1d20ea712886",
+   "gz": 501
+  },
+  {
+   "path": "mods/speedrun/data_json/menus/speedrun/selectSpeedrunDifficultyMenu.json",
+   "size": 8024,
+   "sha256": "6cf0da7167c45525d3a7feeeb77102ed741baac597a029927828ea946bde9fdb",
+   "gz": 927
+  },
+  {
+   "path": "mods/speedrun/data_json/menus/speedrun/speedrunMenu.json",
+   "size": 7491,
+   "sha256": "e23a63b5f23db0d8ee54a91783fdad0e2cc0eef0eb447dbd27581e03e15887c4",
+   "gz": 690
+  },
+  {
+   "path": "mods/speedrun/data_json/menus/speedrun/speedrunResult.json",
+   "size": 7484,
+   "sha256": "a7cd8b94aeea7b11fb0287f01830aa279309c55ec7ae05b11aa504461cdb33a3",
+   "gz": 686
+  },
+  {
+   "path": "mods/speedrun/teams/SPEEDRUN.EDT",
+   "size": 6842,
+   "sha256": "8b10b81261fff1c1d58ea021a50faa68d86cccff6e095fdd4783828ab57626c6",
+   "gz": 1151
+  },
+  {
+   "path": "mods/weather/mod.json",
+   "size": 630,
+   "sha256": "f6b157925fd1e768c283a85a215f153b2bb0622ee4788d7b5cd19dd65ef9ed93",
+   "gz": 362
+  },
+  {
+   "path": "sound/1UP.WAV",
+   "size": 221306,
+   "sha256": "7811c4bbc2b6c853496c3f1463ea362a9f7b68ab9c264d6d2978f49050ae1d06",
+   "gz": 114180
+  },
+  {
+   "path": "sound_dos/accept_1.wav",
+   "size": 592080,
+   "sha256": "6a7184b5f7510553e47c543f274d5344c5d9fe41c30846693b7fbbcf99e02a5a",
+   "gz": 498958
+  },
+  {
+   "path": "sound_dos/join.wav",
+   "size": 603848,
+   "sha256": "821344f16a1048c1ceab529885cde6f805ad756de6a9363f7fea896451278fca",
+   "gz": 505388
+  },
+  {
+   "path": "sound_dos/title.xmi",
+   "size": 22906,
+   "sha256": "069c143469b38031c8d6e5804b15249ef2eba34491d498e7a825b31ce581085f",
+   "gz": 6813
+  },
+  {
+   "path": "sound_dos/united_menu.mp3",
+   "size": 2590062,
+   "sha256": "fd1976ed04cd59d73711db980ad2c9da536187935c863f6fbabefeaa025c2649",
+   "gz": 2584587
+  },
+  {
+   "path": "sound_dos/united_title.mp3",
+   "size": 3217030,
+   "sha256": "f44c44ae8390beeb3a8b97512a8a24186300a71cec4e1d445da376b7e1fc636d",
+   "gz": 3207345
+  },
+  {
+   "path": "sound_dos/commentary/README.txt",
+   "size": 2149,
+   "sha256": "4b02a3c9551efd087a84a0223de73ac51638dedc973f4e4c43187acc8c816ca4",
+   "gz": 929
+  }
+ ]
+}
